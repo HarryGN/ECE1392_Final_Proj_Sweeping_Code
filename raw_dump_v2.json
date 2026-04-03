@@ -1,0 +1,102 @@
+{
+  "design_variables": {
+    "CKB": "0.8",
+    "V_CTRL0": "0.8",
+    "V_CTRL1": "0.8",
+    "Vin_res": "1M",
+    "Vrep_res": "1M",
+    "AVDDL": "0.55",
+    "M_MAIN": "64",
+    "M_MAIN_BTM": "24",
+    "M_REP": "4",
+    "M_REP_BTM": "2",
+    "nfin_ileq": "6",
+    "nfin_latch_n": "8",
+    "nfin_latch_p": "12",
+    "nfin_main": "8",
+    "td_clk": "17.85p",
+    "Vin_cap": "100f",
+    "Vrep_cap": "100f"
+  },
+  "probe:ocnGetResultNames()": "ERR:(\"eval\" 0 t nil (\"*Error* eval: undefined function\" ocnGetResultNames))\n",
+  "probe:simulator()": "Symbol(spectre)",
+  "probe:results()": "[Symbol('tran'), Symbol('tranOp'), Symbol('ac'), Symbol('dcOp'), Symbol('dcOpInfo'), Symbol('sp'), Symbol('model'), Symb",
+  "probe:asiGetResultList(asiGetCurrentSession())": "ERR:(\"eval\" 0 t nil (\"*Error* eval: undefined function\" asiGetResultList))\n",
+  "probe:getData(\"/D_Out\" ?result \"ac\")": "<remote srrWave@0x7d9aa550>",
+  "probe:getData(\"/D_Out\" ?result \"dc\")": "nil",
+  "probe:getData(\"/D_Out\" ?result \"tran\")": "<remote srrWave@0x7d9aa560>",
+  "probe:listSignals()": "ERR:(\"eval\" 0 t nil (\"*Error* eval: undefined function\" listSignals))\n",
+  "probe:ocnGetSignals()": "ERR:(\"eval\" 0 t nil (\"*Error* eval: undefined function\" ocnGetSignals))\n",
+  "probe:ocnYield()": "ERR:(\"eval\" 0 t nil (\"*Error* eval: undefined function\" ocnYield))\n",
+  "dc": {},
+  "ac_28GHz": {
+    "D_Out": {
+      "raw": "(-0.0624951+0.00262136j)",
+      "mag_dB": -24.07544644629688,
+      "phase_deg": 177.59813369387456
+    },
+    "DB_Out": {
+      "raw": "(-0.0625038+0.00262879j)",
+      "mag_dB": -24.0741961951271,
+      "phase_deg": 177.59166870624162
+    },
+    "OUT_PAD": {
+      "raw": "(-1.52873+1.14451j)",
+      "mag_dB": 5.619260642796031,
+      "phase_deg": 143.17900667785594
+    },
+    "OUT_REP": {
+      "raw": "(-0.985327+0.711688j)",
+      "mag_dB": 1.6948901311231057,
+      "phase_deg": 144.1599416608445
+    },
+    "Vin_ILEQ": {
+      "raw": "(-1.54029+1.11894j)",
+      "mag_dB": 5.592505014422952,
+      "phase_deg": 144.00355937760241
+    },
+    "Vrep_ILEQ": {
+      "raw": "(-0.967167+0.732203j)",
+      "mag_dB": 1.6777007642122808,
+      "phase_deg": 142.8721101044008
+    },
+    "PORT0:p": {
+      "raw": "(0.02+0j)",
+      "mag_dB": -33.979400086720375,
+      "phase_deg": 0.0
+    },
+    "VDD": {
+      "raw": "0j",
+      "mag_dB": -Infinity,
+      "phase_deg": 0.0
+    },
+    "M8:g": {
+      "raw": "(2.74408e-07+6.29075e-07j)",
+      "mag_dB": -123.269467238423,
+      "phase_deg": 66.43275054193505
+    },
+    "net1": {
+      "raw": "(-0.0274987+0.00013277j)",
+      "mag_dB": -31.21365549816351,
+      "phase_deg": 179.7233650487257
+    },
+    "net2": {
+      "raw": "(-0.685915+0.560896j)",
+      "mag_dB": -1.0508403386539689,
+      "phase_deg": 140.7259667935885
+    }
+  },
+  "tran_t0": {
+    "D_Out": "0.7283485",
+    "DB_Out": "0.7283485",
+    "OUT_PAD": "0.3975043",
+    "OUT_REP": "0.08656699",
+    "Vin_ILEQ": "0.4000001",
+    "Vrep_ILEQ": "0.4000001",
+    "PORT0:p": "0.008",
+    "VDD": "0.8",
+    "M8:g": "-1.036197e-12",
+    "net1": "2.673963e-07",
+    "net2": "0.3614129"
+  }
+}

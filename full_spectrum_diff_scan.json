@@ -1,0 +1,420 @@
+{
+  "scan": [
+    {
+      "freq_ghz": 1.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 2.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 3.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 4.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 5.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 7.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 8.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 9.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 10.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 11.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 12.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 13.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 14.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 15.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 16.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 17.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 18.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 19.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 20.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 21.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 22.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 23.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 24.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 25.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 26.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 27.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 28.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 29.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 30.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 31.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 32.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 33.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 34.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 35.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 36.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 37.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 38.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 39.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 40.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 41.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 42.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 43.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 44.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 45.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 46.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 47.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 48.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 49.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 50.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 51.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 52.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 53.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 54.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 55.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 56.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 57.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 58.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 59.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    },
+    {
+      "freq_ghz": 60.0,
+      "dout_mag": 0.0363891,
+      "dbout_mag": 0.0363891,
+      "diff_mag": 0.0,
+      "diff_db": -Infinity
+    }
+  ],
+  "peak_differential_db": null,
+  "peak_frequency_ghz": null,
+  "verdict": "NO PEAKING"
+}

@@ -1,0 +1,1618 @@
+{
+  "source": "d:\\ECE1392\\Final_Proj\\tb_SBD_top_remote_netlist.scs",
+  "instance_count": 58,
+  "instances": [
+    {
+      "instance": "V8",
+      "nodes": [
+        "PRBS1",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "type=prbs val0=800m val1=0 rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[123]",
+      "raw": "V8 (PRBS1 0) vsource type=prbs val0=800m val1=0 rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[123]"
+    },
+    {
+      "instance": "V6",
+      "nodes": [
+        "PRBS_REP",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "type=prbs val0=0 val1=800m rise=2p fall=2p          delay=td_rep period=17.86p registerlength=13 lfsrseed=[2 4 6 8 10          12 14 16 18 20 22 24 26 28 30 32]",
+      "raw": "V6 (PRBS_REP 0) vsource type=prbs val0=0 val1=800m rise=2p fall=2p          delay=td_rep period=17.86p registerlength=13 lfsrseed=[2 4 6 8 10          12 14 16 18 20 22 24 26 28 30 32]"
+    },
+    {
+      "instance": "V5",
+      "nodes": [
+        "PRBS1",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "type=prbs val0=800m val1=0 rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[123]",
+      "raw": "V5 (PRBS1 0) vsource type=prbs val0=800m val1=0 rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[123]"
+    },
+    {
+      "instance": "V3",
+      "nodes": [
+        "PRBS",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "type=prbs val0=0 val1=800m rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[2 4 6 8 10 12 14 16 18          20 22 24 26 28 30 32]",
+      "raw": "V3 (PRBS 0) vsource type=prbs val0=0 val1=800m rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[2 4 6 8 10 12 14 16 18          20 22 24 26 28 30 32]"
+    },
+    {
+      "instance": "M27",
+      "nodes": [
+        "Vb",
+        "Vin_ILEQ1",
+        "Va",
+        "Va"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M27 (Vb Vin_ILEQ1 Va Va) pch_lvt_mac l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M33",
+      "nodes": [
+        "Vd",
+        "Vrep_ILEQ0",
+        "Vc",
+        "Vc"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M33 (Vd Vrep_ILEQ0 Vc Vc) pch_lvt_mac l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M32",
+      "nodes": [
+        "Vb",
+        "Vin_ILEQ0",
+        "Va",
+        "Va"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M32 (Vb Vin_ILEQ0 Va Va) pch_lvt_mac l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M26",
+      "nodes": [
+        "D_Out",
+        "DB_Out",
+        "VDD",
+        "VDD"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_latch_p          w=10n+48n*(nfin_latch_p-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M26 (D_Out DB_Out VDD VDD) pch_lvt_mac l=16.0n nfin=nfin_latch_p          w=10n+48n*(nfin_latch_p-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M25",
+      "nodes": [
+        "DB_Out",
+        "D_Out",
+        "VDD",
+        "VDD"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_latch_p          w=10n+48n*(nfin_latch_p-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M25 (DB_Out D_Out VDD VDD) pch_lvt_mac l=16.0n nfin=nfin_latch_p          w=10n+48n*(nfin_latch_p-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M19",
+      "nodes": [
+        "net44",
+        "CKB",
+        "VDD",
+        "VDD"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M19 (net44 CKB VDD VDD) pch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M30",
+      "nodes": [
+        "Vd",
+        "Vrep_ILEQ1",
+        "Vc",
+        "Vc"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M30 (Vd Vrep_ILEQ1 Vc Vc) pch_lvt_mac l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M15",
+      "nodes": [
+        "DB_Out",
+        "Vd",
+        "net44",
+        "net44"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16n nfin=2 w=58n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M15 (DB_Out Vd net44 net44) pch_lvt_mac l=16n nfin=2 w=58n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M20",
+      "nodes": [
+        "Vc",
+        "CKB",
+        "VDD",
+        "VDD"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M20 (Vc CKB VDD VDD) pch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M8",
+      "nodes": [
+        "D_Out",
+        "Vb",
+        "net13",
+        "net13"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16n nfin=2 w=58n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M8 (D_Out Vb net13 net13) pch_lvt_mac l=16n nfin=2 w=58n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M7",
+      "nodes": [
+        "net13",
+        "CKB",
+        "VDD",
+        "VDD"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M7 (net13 CKB VDD VDD) pch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M5",
+      "nodes": [
+        "Va",
+        "CKB",
+        "VDD",
+        "VDD"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M5 (Va CKB VDD VDD) pch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M4",
+      "nodes": [
+        "Vb",
+        "TX_0_OUT_PAD",
+        "Va",
+        "Va"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_main          w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M4 (Vb TX_0_OUT_PAD Va Va) pch_lvt_mac l=16.0n nfin=nfin_main          w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M11",
+      "nodes": [
+        "Vd",
+        "TX_0_OUT_REP",
+        "Vc",
+        "Vc"
+      ],
+      "cell": "pch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_main          w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M11 (Vd TX_0_OUT_REP Vc Vc) pch_lvt_mac l=16.0n nfin=nfin_main          w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "V22",
+      "nodes": [
+        "VBIAS_REP",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=400.0m mag=1 phase=180 type=dc",
+      "raw": "V22 (VBIAS_REP 0) vsource dc=400.0m mag=1 phase=180 type=dc"
+    },
+    {
+      "instance": "V21",
+      "nodes": [
+        "VDC_REP",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=400.0m mag=1 phase=180 type=dc",
+      "raw": "V21 (VDC_REP 0) vsource dc=400.0m mag=1 phase=180 type=dc"
+    },
+    {
+      "instance": "V18",
+      "nodes": [
+        "CKB1",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=CKB mag=1 type=dc",
+      "raw": "V18 (CKB1 0) vsource dc=CKB mag=1 type=dc"
+    },
+    {
+      "instance": "V23",
+      "nodes": [
+        "BIAS_ILEQ",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=300.0m type=dc",
+      "raw": "V23 (BIAS_ILEQ 0) vsource dc=300.0m type=dc"
+    },
+    {
+      "instance": "V19",
+      "nodes": [
+        "CILEQ_1",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=V_CTRL1 type=dc",
+      "raw": "V19 (CILEQ_1 0) vsource dc=V_CTRL1 type=dc"
+    },
+    {
+      "instance": "V2",
+      "nodes": [
+        "VDD",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=800.0m type=dc",
+      "raw": "V2 (VDD 0) vsource dc=800.0m type=dc"
+    },
+    {
+      "instance": "V4",
+      "nodes": [
+        "VDD_REP",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=800.0m type=dc",
+      "raw": "V4 (VDD_REP 0) vsource dc=800.0m type=dc"
+    },
+    {
+      "instance": "V20",
+      "nodes": [
+        "CILEQ_0",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=V_CTRL0 type=dc",
+      "raw": "V20 (CILEQ_0 0) vsource dc=V_CTRL0 type=dc"
+    },
+    {
+      "instance": "V0",
+      "nodes": [
+        "VBIAS",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=300m phase=0 type=dc",
+      "raw": "V0 (VBIAS 0) vsource dc=300m phase=0 type=dc"
+    },
+    {
+      "instance": "V7",
+      "nodes": [
+        "VDC",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "dc=400.0m mag=0 phase=0 type=dc",
+      "raw": "V7 (VDC 0) vsource dc=400.0m mag=0 phase=0 type=dc"
+    },
+    {
+      "instance": "V14",
+      "nodes": [
+        "CK",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "type=pulse val0=0 val1=800.0m period=35.7p delay=td_clk          rise=2p fall=2p width=17.85p",
+      "raw": "V14 (CK 0) vsource type=pulse val0=0 val1=800.0m period=35.7p delay=td_clk          rise=2p fall=2p width=17.85p"
+    },
+    {
+      "instance": "V15",
+      "nodes": [
+        "CKB",
+        "0"
+      ],
+      "cell": "vsource",
+      "params": "type=pulse val0=0 val1=800.0m period=35.7p rise=2p          fall=2p width=17.85p",
+      "raw": "V15 (CKB 0) vsource type=pulse val0=0 val1=800.0m period=35.7p rise=2p          fall=2p width=17.85p"
+    },
+    {
+      "instance": "NPORT0",
+      "nodes": [
+        "TX_0_OUT_PAD",
+        "0",
+        "TX_1_OUT_PAD",
+        "0"
+      ],
+      "cell": "nport",
+      "params": "file=\"/nfs/ug/homes-0/g/guanhao7/Downloads/ece1392_SBD_channel.s2p\"          interp=spline",
+      "raw": "NPORT0 ( TX_0_OUT_PAD 0 TX_1_OUT_PAD 0) nport          file=\"/nfs/ug/homes-0/g/guanhao7/Downloads/ece1392_SBD_channel.s2p\"          interp=spline"
+    },
+    {
+      "instance": "R5",
+      "nodes": [
+        "BIAS_ILEQ",
+        "Vrep_ILEQ0"
+      ],
+      "cell": "resistor",
+      "params": "r=Vrep_res",
+      "raw": "R5 (BIAS_ILEQ Vrep_ILEQ0) resistor r=Vrep_res"
+    },
+    {
+      "instance": "R18",
+      "nodes": [
+        "TX_1_OUT_PAD",
+        "0"
+      ],
+      "cell": "resistor",
+      "params": "r=50",
+      "raw": "R18 (TX_1_OUT_PAD 0) resistor r=50"
+    },
+    {
+      "instance": "R4",
+      "nodes": [
+        "BIAS_ILEQ",
+        "Vin_ILEQ0"
+      ],
+      "cell": "resistor",
+      "params": "r=Vin_res",
+      "raw": "R4 (BIAS_ILEQ Vin_ILEQ0) resistor r=Vin_res"
+    },
+    {
+      "instance": "R2",
+      "nodes": [
+        "BIAS_ILEQ",
+        "Vrep_ILEQ1"
+      ],
+      "cell": "resistor",
+      "params": "r=Vrep_res",
+      "raw": "R2 (BIAS_ILEQ Vrep_ILEQ1) resistor r=Vrep_res"
+    },
+    {
+      "instance": "R3",
+      "nodes": [
+        "BIAS_ILEQ",
+        "Vin_ILEQ1"
+      ],
+      "cell": "resistor",
+      "params": "r=Vin_res",
+      "raw": "R3 (BIAS_ILEQ Vin_ILEQ1) resistor r=Vin_res"
+    },
+    {
+      "instance": "R19",
+      "nodes": [
+        "net1",
+        "0"
+      ],
+      "cell": "resistor",
+      "params": "r=R_Rep_Load",
+      "raw": "R19 (net1 0) resistor r=R_Rep_Load"
+    },
+    {
+      "instance": "C0",
+      "nodes": [
+        "TX_0_OUT_PAD",
+        "Vin_ILEQ0"
+      ],
+      "cell": "capacitor",
+      "params": "c=Vin_cap",
+      "raw": "C0 (TX_0_OUT_PAD Vin_ILEQ0) capacitor c=Vin_cap"
+    },
+    {
+      "instance": "C2",
+      "nodes": [
+        "Vrep_ILEQ1",
+        "TX_0_OUT_REP"
+      ],
+      "cell": "capacitor",
+      "params": "c=Vrep_cap",
+      "raw": "C2 (Vrep_ILEQ1 TX_0_OUT_REP) capacitor c=Vrep_cap"
+    },
+    {
+      "instance": "C1",
+      "nodes": [
+        "TX_0_OUT_PAD",
+        "Vin_ILEQ1"
+      ],
+      "cell": "capacitor",
+      "params": "c=Vin_cap",
+      "raw": "C1 (TX_0_OUT_PAD Vin_ILEQ1) capacitor c=Vin_cap"
+    },
+    {
+      "instance": "C3",
+      "nodes": [
+        "Vrep_ILEQ0",
+        "TX_0_OUT_REP"
+      ],
+      "cell": "capacitor",
+      "params": "c=Vrep_cap",
+      "raw": "C3 (Vrep_ILEQ0 TX_0_OUT_REP) capacitor c=Vrep_cap"
+    },
+    {
+      "instance": "M28",
+      "nodes": [
+        "Vin_ILEQ1",
+        "CILEQ_1",
+        "Vrep_ILEQ1",
+        "Vrep_ILEQ1"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n          nfin=nfin_main w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M28 (Vin_ILEQ1 CILEQ_1 Vrep_ILEQ1 Vrep_ILEQ1) nch_lvt_mac l=16.0n          nfin=nfin_main w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M29",
+      "nodes": [
+        "Vin_ILEQ0",
+        "CILEQ_0",
+        "Vrep_ILEQ0",
+        "Vrep_ILEQ0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n          nfin=nfin_main w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M29 (Vin_ILEQ0 CILEQ_0 Vrep_ILEQ0 Vrep_ILEQ0) nch_lvt_mac l=16.0n          nfin=nfin_main w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M35",
+      "nodes": [
+        "TX_1_OUT_PAD",
+        "PRBS1",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_MAIN_BTM          w=10n+48n*(nfin_MAIN_BTM-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M35 (TX_1_OUT_PAD PRBS1 0 0) nch_lvt_mac l=16.0n nfin=nfin_MAIN_BTM          w=10n+48n*(nfin_MAIN_BTM-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M34",
+      "nodes": [
+        "TX_1_OUT_REP",
+        "PRBS1",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_REP_BTM          w=10n+48n*(nfin_REP_BTM-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M34 (TX_1_OUT_REP PRBS1 0 0) nch_lvt_mac l=16.0n nfin=nfin_REP_BTM          w=10n+48n*(nfin_REP_BTM-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M31",
+      "nodes": [
+        "Vd",
+        "CKB",
+        "Vb",
+        "Vb"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_cross          w=10n+48n*(nfin_cross-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M31 (Vd CKB Vb Vb) nch_lvt_mac l=16.0n nfin=nfin_cross          w=10n+48n*(nfin_cross-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M37",
+      "nodes": [
+        "VDD",
+        "PRBS1",
+        "TX_1_OUT_PAD",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_MAIN          w=10n+48n*(nfin_MAIN-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M37 (VDD PRBS1 TX_1_OUT_PAD 0) nch_lvt_mac l=16.0n nfin=nfin_MAIN          w=10n+48n*(nfin_MAIN-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M24",
+      "nodes": [
+        "D_Out",
+        "DB_Out",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_latch_n          w=10n+48n*(nfin_latch_n-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M24 (D_Out DB_Out 0 0) nch_lvt_mac l=16.0n nfin=nfin_latch_n          w=10n+48n*(nfin_latch_n-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M23",
+      "nodes": [
+        "DB_Out",
+        "D_Out",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_latch_n          w=10n+48n*(nfin_latch_n-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M23 (DB_Out D_Out 0 0) nch_lvt_mac l=16.0n nfin=nfin_latch_n          w=10n+48n*(nfin_latch_n-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M21",
+      "nodes": [
+        "DB_Out",
+        "CKB",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M21 (DB_Out CKB 0 0) nch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M10",
+      "nodes": [
+        "D_Out",
+        "CKB",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n",
+      "raw": "M10 (D_Out CKB 0 0) nch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n"
+    },
+    {
+      "instance": "M36",
+      "nodes": [
+        "VDD_REP",
+        "PRBS1",
+        "TX_1_OUT_REP",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_REP          w=10n+48n*(nfin_REP-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M36 (VDD_REP PRBS1 TX_1_OUT_REP 0) nch_lvt_mac l=16.0n nfin=nfin_REP          w=10n+48n*(nfin_REP-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M6",
+      "nodes": [
+        "Vb",
+        "CKB",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1 sa=90n          sb=90n",
+      "raw": "M6 (Vb CKB 0 0) nch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1 sa=90n          sb=90n"
+    },
+    {
+      "instance": "M22",
+      "nodes": [
+        "Vd",
+        "CKB",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=4 w=154.00n multi=1 nf=1 sa=90n          sb=90n",
+      "raw": "M22 (Vd CKB 0 0) nch_lvt_mac l=16.0n nfin=4 w=154.00n multi=1 nf=1 sa=90n          sb=90n"
+    },
+    {
+      "instance": "M0",
+      "nodes": [
+        "VDD",
+        "PRBS",
+        "TX_0_OUT_PAD",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_MAIN          w=10n+48n*(nfin_MAIN-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M0 (VDD PRBS TX_0_OUT_PAD 0) nch_lvt_mac l=16.0n nfin=nfin_MAIN          w=10n+48n*(nfin_MAIN-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M1",
+      "nodes": [
+        "TX_0_OUT_PAD",
+        "PRBS",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_MAIN_BTM          w=10n+48n*(nfin_MAIN_BTM-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M1 (TX_0_OUT_PAD PRBS 0 0) nch_lvt_mac l=16.0n nfin=nfin_MAIN_BTM          w=10n+48n*(nfin_MAIN_BTM-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M3",
+      "nodes": [
+        "VDD_REP",
+        "PRBS_REP",
+        "TX_0_OUT_REP",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_REP          w=10n+48n*(nfin_REP-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M3 (VDD_REP PRBS_REP TX_0_OUT_REP 0) nch_lvt_mac l=16.0n nfin=nfin_REP          w=10n+48n*(nfin_REP-1) multi=1 nf=1 sa=90n sb=90n"
+    },
+    {
+      "instance": "M2",
+      "nodes": [
+        "TX_0_OUT_REP",
+        "PRBS_REP",
+        "0",
+        "0"
+      ],
+      "cell": "nch_lvt_mac",
+      "params": "l=16.0n nfin=nfin_REP_BTM          w=10n+48n*(nfin_REP_BTM-1) multi=1 nf=1 sa=90n sb=90n",
+      "raw": "M2 (TX_0_OUT_REP PRBS_REP 0 0) nch_lvt_mac l=16.0n nfin=nfin_REP_BTM          w=10n+48n*(nfin_REP_BTM-1) multi=1 nf=1 sa=90n sb=90n"
+    }
+  ],
+  "nets": {
+    "PRBS1": [
+      {
+        "instance": "V8",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V5",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M35",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M34",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M37",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M36",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "0": [
+      {
+        "instance": "V8",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V6",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V5",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V3",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V22",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V21",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V18",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V23",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V19",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V2",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V4",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V20",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V0",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V7",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V14",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "V15",
+        "pin_index": 1,
+        "cell": "vsource"
+      },
+      {
+        "instance": "NPORT0",
+        "pin_index": 1,
+        "cell": "nport"
+      },
+      {
+        "instance": "NPORT0",
+        "pin_index": 3,
+        "cell": "nport"
+      },
+      {
+        "instance": "R18",
+        "pin_index": 1,
+        "cell": "resistor"
+      },
+      {
+        "instance": "R19",
+        "pin_index": 1,
+        "cell": "resistor"
+      },
+      {
+        "instance": "M35",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M35",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M34",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M34",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M37",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M24",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M24",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M23",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M23",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M21",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M21",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M10",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M10",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M36",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M6",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M6",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M22",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M22",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M0",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M1",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M1",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M3",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M2",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M2",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "PRBS_REP": [
+      {
+        "instance": "V6",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M3",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M2",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "PRBS": [
+      {
+        "instance": "V3",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M0",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M1",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "Vb": [
+      {
+        "instance": "M27",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M32",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M8",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M4",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M31",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M31",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M6",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "Vin_ILEQ1": [
+      {
+        "instance": "M27",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "R3",
+        "pin_index": 1,
+        "cell": "resistor"
+      },
+      {
+        "instance": "C1",
+        "pin_index": 1,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "M28",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "Va": [
+      {
+        "instance": "M27",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M27",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M32",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M32",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M5",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M4",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M4",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      }
+    ],
+    "Vd": [
+      {
+        "instance": "M33",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M30",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M15",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M11",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M31",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M22",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "Vrep_ILEQ0": [
+      {
+        "instance": "M33",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "R5",
+        "pin_index": 1,
+        "cell": "resistor"
+      },
+      {
+        "instance": "C3",
+        "pin_index": 0,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "M29",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M29",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "Vc": [
+      {
+        "instance": "M33",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M33",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M30",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M30",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M20",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M11",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M11",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      }
+    ],
+    "Vin_ILEQ0": [
+      {
+        "instance": "M32",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "R4",
+        "pin_index": 1,
+        "cell": "resistor"
+      },
+      {
+        "instance": "C0",
+        "pin_index": 1,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "M29",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "D_Out": [
+      {
+        "instance": "M26",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M25",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M8",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M24",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M23",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M10",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "DB_Out": [
+      {
+        "instance": "M26",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M25",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M15",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M24",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M23",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M21",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "VDD": [
+      {
+        "instance": "M26",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M26",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M25",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M25",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M19",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M19",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M20",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M20",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M7",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M7",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M5",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M5",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "V2",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M37",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M0",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "net44": [
+      {
+        "instance": "M19",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M15",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M15",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      }
+    ],
+    "CKB": [
+      {
+        "instance": "M19",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M20",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M7",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M5",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "V15",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M31",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M21",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M10",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M6",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M22",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "Vrep_ILEQ1": [
+      {
+        "instance": "M30",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "R2",
+        "pin_index": 1,
+        "cell": "resistor"
+      },
+      {
+        "instance": "C2",
+        "pin_index": 0,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "M28",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M28",
+        "pin_index": 3,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "net13": [
+      {
+        "instance": "M8",
+        "pin_index": 2,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M8",
+        "pin_index": 3,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "M7",
+        "pin_index": 0,
+        "cell": "pch_lvt_mac"
+      }
+    ],
+    "TX_0_OUT_PAD": [
+      {
+        "instance": "M4",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "NPORT0",
+        "pin_index": 0,
+        "cell": "nport"
+      },
+      {
+        "instance": "C0",
+        "pin_index": 0,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "C1",
+        "pin_index": 0,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "M0",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M1",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "TX_0_OUT_REP": [
+      {
+        "instance": "M11",
+        "pin_index": 1,
+        "cell": "pch_lvt_mac"
+      },
+      {
+        "instance": "C2",
+        "pin_index": 1,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "C3",
+        "pin_index": 1,
+        "cell": "capacitor"
+      },
+      {
+        "instance": "M3",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M2",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "VBIAS_REP": [
+      {
+        "instance": "V22",
+        "pin_index": 0,
+        "cell": "vsource"
+      }
+    ],
+    "VDC_REP": [
+      {
+        "instance": "V21",
+        "pin_index": 0,
+        "cell": "vsource"
+      }
+    ],
+    "CKB1": [
+      {
+        "instance": "V18",
+        "pin_index": 0,
+        "cell": "vsource"
+      }
+    ],
+    "BIAS_ILEQ": [
+      {
+        "instance": "V23",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "R5",
+        "pin_index": 0,
+        "cell": "resistor"
+      },
+      {
+        "instance": "R4",
+        "pin_index": 0,
+        "cell": "resistor"
+      },
+      {
+        "instance": "R2",
+        "pin_index": 0,
+        "cell": "resistor"
+      },
+      {
+        "instance": "R3",
+        "pin_index": 0,
+        "cell": "resistor"
+      }
+    ],
+    "CILEQ_1": [
+      {
+        "instance": "V19",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M28",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "VDD_REP": [
+      {
+        "instance": "V4",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M36",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M3",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "CILEQ_0": [
+      {
+        "instance": "V20",
+        "pin_index": 0,
+        "cell": "vsource"
+      },
+      {
+        "instance": "M29",
+        "pin_index": 1,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "VBIAS": [
+      {
+        "instance": "V0",
+        "pin_index": 0,
+        "cell": "vsource"
+      }
+    ],
+    "VDC": [
+      {
+        "instance": "V7",
+        "pin_index": 0,
+        "cell": "vsource"
+      }
+    ],
+    "CK": [
+      {
+        "instance": "V14",
+        "pin_index": 0,
+        "cell": "vsource"
+      }
+    ],
+    "TX_1_OUT_PAD": [
+      {
+        "instance": "NPORT0",
+        "pin_index": 2,
+        "cell": "nport"
+      },
+      {
+        "instance": "R18",
+        "pin_index": 0,
+        "cell": "resistor"
+      },
+      {
+        "instance": "M35",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M37",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      }
+    ],
+    "net1": [
+      {
+        "instance": "R19",
+        "pin_index": 0,
+        "cell": "resistor"
+      }
+    ],
+    "TX_1_OUT_REP": [
+      {
+        "instance": "M34",
+        "pin_index": 0,
+        "cell": "nch_lvt_mac"
+      },
+      {
+        "instance": "M36",
+        "pin_index": 2,
+        "cell": "nch_lvt_mac"
+      }
+    ]
+  }
+}

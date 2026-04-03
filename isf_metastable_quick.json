@@ -1,0 +1,70 @@
+{
+  "mode": "quick",
+  "design_variables": {
+    "vos_var": "0.8",
+    "V_os": "5.000000e-02",
+    "tau": "0",
+    "CKB": "0",
+    "V_CTRL0": "0.8",
+    "V_CTRL1": "0.8",
+    "Vin_res": "1M",
+    "Vrep_res": "1M",
+    "AVDDL": "0.55",
+    "M_MAIN": "64",
+    "M_MAIN_BTM": "24",
+    "M_REP": "4",
+    "M_REP_BTM": "2",
+    "nfin_ileq": "6",
+    "nfin_latch_n": "8",
+    "nfin_latch_p": "12",
+    "nfin_main": "8",
+    "td_clk": "17.85p",
+    "Vin_cap": "100f",
+    "Vrep_cap": "100f"
+  },
+  "vos_binding_precheck": {
+    "samples": {
+      "OUT_PAD": [
+        0.1496194,
+        0.1496194,
+        0.1496194
+      ],
+      "OUT_REP": [
+        0.2546356,
+        0.2546356,
+        0.2546356
+      ],
+      "Vin_ILEQ0": [
+        0.5504749,
+        0.5504749,
+        0.5504749
+      ],
+      "Vrep_ILEQ0": [
+        0.6512118,
+        0.6512118,
+        0.6512118
+      ],
+      "D_Out": [
+        0.8049289,
+        0.8049289,
+        0.8049289
+      ],
+      "DB_Out": [
+        0.0336832,
+        0.0336832,
+        0.0336832
+      ]
+    },
+    "spans": {
+      "OUT_PAD": 0.0,
+      "OUT_REP": 0.0,
+      "Vin_ILEQ0": 0.0,
+      "Vrep_ILEQ0": 0.0,
+      "D_Out": 0.0,
+      "DB_Out": 0.0
+    },
+    "max_span": 0.0,
+    "bound": false
+  },
+  "status": "BLOCKED_VOS_NOT_COUPLED"
+}

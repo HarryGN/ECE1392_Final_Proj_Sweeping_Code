@@ -1,0 +1,936 @@
+{
+  "step1_operating_point": {
+    "initial_regions": {
+      "Main Input Pair": {
+        "M4": {
+          "region": null,
+          "expr": null
+        },
+        "M11": {
+          "region": null,
+          "expr": null
+        }
+      },
+      "ILEQ Input Pair": {
+        "M9<0>": {
+          "region": null,
+          "expr": null
+        },
+        "M9<1>": {
+          "region": null,
+          "expr": null
+        },
+        "M16<0>": {
+          "region": null,
+          "expr": null
+        },
+        "M16<1>": {
+          "region": null,
+          "expr": null
+        }
+      }
+    },
+    "initial_all_region2": false,
+    "recovery_attempted": true,
+    "recovery_sweep": [
+      {
+        "AVDDL": "0.50",
+        "M_MAIN_BTM": 24,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.50",
+        "M_MAIN_BTM": 32,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.50",
+        "M_MAIN_BTM": 48,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.50",
+        "M_MAIN_BTM": 64,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.50",
+        "M_MAIN_BTM": 96,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.50",
+        "M_MAIN_BTM": 128,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.55",
+        "M_MAIN_BTM": 24,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.55",
+        "M_MAIN_BTM": 32,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.55",
+        "M_MAIN_BTM": 48,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.55",
+        "M_MAIN_BTM": 64,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.55",
+        "M_MAIN_BTM": 96,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.55",
+        "M_MAIN_BTM": 128,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.60",
+        "M_MAIN_BTM": 24,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.60",
+        "M_MAIN_BTM": 32,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.60",
+        "M_MAIN_BTM": 48,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.60",
+        "M_MAIN_BTM": 64,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.60",
+        "M_MAIN_BTM": 96,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.60",
+        "M_MAIN_BTM": 128,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.65",
+        "M_MAIN_BTM": 24,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.65",
+        "M_MAIN_BTM": 32,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.65",
+        "M_MAIN_BTM": 48,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.65",
+        "M_MAIN_BTM": 64,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.65",
+        "M_MAIN_BTM": 96,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      },
+      {
+        "AVDDL": "0.65",
+        "M_MAIN_BTM": 128,
+        "all_region2": false,
+        "regions": {
+          "Main Input Pair": {
+            "M4": {
+              "region": null,
+              "expr": null
+            },
+            "M11": {
+              "region": null,
+              "expr": null
+            }
+          },
+          "ILEQ Input Pair": {
+            "M9<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M9<1>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<0>": {
+              "region": null,
+              "expr": null
+            },
+            "M16<1>": {
+              "region": null,
+              "expr": null
+            }
+          }
+        }
+      }
+    ],
+    "recovered_all_region2": false
+  },
+  "step2_ctrl_trend": {
+    "sp_outputs": [
+      "s11"
+    ],
+    "trace_used": "s11",
+    "rows": [
+      {
+        "ctrl": "00",
+        "ctrl0": "0",
+        "ctrl1": "0",
+        "gain_28g_db": -18.051178722609784
+      },
+      {
+        "ctrl": "01",
+        "ctrl0": "0",
+        "ctrl1": "0.8",
+        "gain_28g_db": -18.051178722609784
+      },
+      {
+        "ctrl": "11",
+        "ctrl0": "0.8",
+        "ctrl1": "0.8",
+        "gain_28g_db": -18.051178722609784
+      }
+    ],
+    "gain_28g_span_db": 0.0,
+    "curve_overlap_alarm": true,
+    "plot": "d:\\ECE1392\\Final_Proj\\ileq_ctrl_trend_1g_60g_v2.png",
+    "note": "If only s11 is available, this is not D_out/DB_out latch gain and cannot prove ILEQ path control."
+  },
+  "step3_vincap_sensitivity": {
+    "trace_used": "s11",
+    "rows": [
+      {
+        "Vin_cap": "10f",
+        "gain_28g_db": -18.051178722609784,
+        "peak_freq_hz": 58185546269.25972,
+        "peak_freq_ghz": 58.18554626925972
+      },
+      {
+        "Vin_cap": "50f",
+        "gain_28g_db": -18.051178722609784,
+        "peak_freq_hz": 58185546269.25972,
+        "peak_freq_ghz": 58.18554626925972
+      },
+      {
+        "Vin_cap": "100f",
+        "gain_28g_db": -18.051178722609784,
+        "peak_freq_hz": 58185546269.25972,
+        "peak_freq_ghz": 58.18554626925972
+      }
+    ],
+    "peak_freq_shift_hz": 0.0,
+    "curve_no_move_alarm": true,
+    "plot": "d:\\ECE1392\\Final_Proj\\ileq_vincap_trend_1g_60g_v2.png",
+    "note": "If curves do not move, either RC path is disconnected or measurement node does not include equalizer output."
+  }
+}

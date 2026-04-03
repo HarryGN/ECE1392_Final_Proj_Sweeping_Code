@@ -1,0 +1,141 @@
+{
+  "trials": [
+    {
+      "set": {
+        "M_MAIN": 8,
+        "M_REP": 1,
+        "R_REP": 500
+      },
+      "readback": {
+        "M_MAIN": "8",
+        "M_REP": "1",
+        "R_REP": "500"
+      },
+      "metrics": {
+        "rl28_db": -11.29748,
+        "worst_rl_db_0p1_to_56g": -9.084532,
+        "ratio": 3.95456,
+        "residual": 4.090347e-07
+      }
+    },
+    {
+      "set": {
+        "M_MAIN": 12,
+        "M_REP": 2,
+        "R_REP": 900
+      },
+      "readback": {
+        "M_MAIN": "12",
+        "M_REP": "2",
+        "R_REP": "900"
+      },
+      "metrics": {
+        "rl28_db": -11.29748,
+        "worst_rl_db_0p1_to_56g": -9.084532,
+        "ratio": 3.95456,
+        "residual": 4.090347e-07
+      }
+    },
+    {
+      "set": {
+        "M_MAIN": 16,
+        "M_REP": 3,
+        "R_REP": 1400
+      },
+      "readback": {
+        "M_MAIN": "16",
+        "M_REP": "3",
+        "R_REP": "1400"
+      },
+      "metrics": {
+        "rl28_db": -11.29748,
+        "worst_rl_db_0p1_to_56g": -9.084532,
+        "ratio": 3.95456,
+        "residual": 4.090347e-07
+      }
+    },
+    {
+      "set": {
+        "M_MAIN": 20,
+        "M_REP": 4,
+        "R_REP": 2200
+      },
+      "readback": {
+        "M_MAIN": "20",
+        "M_REP": "4",
+        "R_REP": "2200"
+      },
+      "metrics": {
+        "rl28_db": -11.29748,
+        "worst_rl_db_0p1_to_56g": -9.084532,
+        "ratio": 3.95456,
+        "residual": 4.090347e-07
+      }
+    },
+    {
+      "set": {
+        "M_MAIN": 24,
+        "M_REP": 6,
+        "R_REP": 3200
+      },
+      "readback": {
+        "M_MAIN": "24",
+        "M_REP": "6",
+        "R_REP": "3200"
+      },
+      "metrics": {
+        "rl28_db": -11.29748,
+        "worst_rl_db_0p1_to_56g": -9.084532,
+        "ratio": 3.95456,
+        "residual": 4.090347e-07
+      }
+    }
+  ],
+  "summary": {
+    "unique_readback_triplets": [
+      [
+        "12",
+        "2",
+        "900"
+      ],
+      [
+        "16",
+        "3",
+        "1400"
+      ],
+      [
+        "20",
+        "4",
+        "2200"
+      ],
+      [
+        "24",
+        "6",
+        "3200"
+      ],
+      [
+        "8",
+        "1",
+        "500"
+      ]
+    ],
+    "count_unique_readback_triplets": 5,
+    "unique_rl28_values": [
+      -11.29748
+    ],
+    "count_unique_rl28_values": 1,
+    "unique_worst_rl_values": [
+      -9.084532
+    ],
+    "count_unique_worst_rl_values": 1,
+    "unique_ratio_values": [
+      3.95456
+    ],
+    "count_unique_ratio_values": 1,
+    "unique_residual_values": [
+      4.090347e-07
+    ],
+    "count_unique_residual_values": 1
+  },
+  "interpretation_hint": "If readbacks change but SP metrics stay identical, variables are likely not connected to SP netlisted path."
+}

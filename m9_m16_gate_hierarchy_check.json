@@ -1,0 +1,35 @@
+{
+  "candidates_tested": {
+    "M9:g": {
+      "readable": false
+    },
+    "M16:g": {
+      "readable": false
+    },
+    "I_ILEQ/M9:g": {
+      "readable": false
+    },
+    "I_ILEQ/M16:g": {
+      "readable": false
+    },
+    "ILEQ.M9:g": {
+      "readable": false
+    },
+    "ILEQ.M16:g": {
+      "readable": false
+    },
+    "ILEQ_M9:g": {
+      "readable": false
+    },
+    "ILEQ_M16:g": {
+      "readable": false
+    },
+    "xILEQ/M9:g": {
+      "readable": false
+    },
+    "xILEQ/M16:g": {
+      "readable": false
+    }
+  },
+  "working_nodes": []
+}

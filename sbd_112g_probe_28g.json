@@ -1,0 +1,41 @@
+{
+  "sp_outputs": [
+    "s11"
+  ],
+  "probe_records": [
+    {
+      "point": {
+        "nfin_main": 12,
+        "M_REP": 8,
+        "M_REP_BTM": 4,
+        "Vin_res": "12k",
+        "Vin_cap": "25f",
+        "AVDDL": "0.45"
+      },
+      "expr_results": {
+        "db20(mag(value(v(\"/OUT_PAD\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/OUT_PAD\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/out\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/out\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/net1\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/net1\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/s21\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/s21\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/s11\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/s11\" ?result \"sp\") 1.0e8)))": 0.04284881
+      }
+    },
+    {
+      "point": {
+        "nfin_main": 12,
+        "M_REP": 10,
+        "M_REP_BTM": 5,
+        "Vin_res": "8k",
+        "Vin_cap": "20f",
+        "AVDDL": "0.50"
+      },
+      "expr_results": {
+        "db20(mag(value(v(\"/OUT_PAD\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/OUT_PAD\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/out\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/out\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/net1\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/net1\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/s21\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/s21\" ?result \"sp\") 1.0e8)))": null,
+        "db20(mag(value(v(\"/s11\" ?result \"sp\") 2.8e10)))-db20(mag(value(v(\"/s11\" ?result \"sp\") 1.0e8)))": 0.04284881
+      }
+    }
+  ]
+}

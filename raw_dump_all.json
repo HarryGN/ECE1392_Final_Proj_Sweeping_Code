@@ -1,0 +1,27 @@
+{
+  "design_variables": {
+    "CKB": "0.8",
+    "V_CTRL0": "0.8",
+    "V_CTRL1": "0.8",
+    "Vin_res": "1M",
+    "Vrep_res": "1M",
+    "AVDDL": "0.55",
+    "M_MAIN": "64",
+    "M_MAIN_BTM": "24",
+    "M_REP": "4",
+    "M_REP_BTM": "2",
+    "nfin_ileq": "6",
+    "nfin_latch_n": "8",
+    "nfin_latch_p": "12",
+    "nfin_main": "8",
+    "td_clk": "17.85p",
+    "Vin_cap": "100f",
+    "Vrep_cap": "100f"
+  },
+  "signal_names_ac": [],
+  "signal_names_dc": [],
+  "signal_names_tran": [],
+  "dc_values": {},
+  "ac_values_28GHz": {},
+  "tran_values_sample": {}
+}

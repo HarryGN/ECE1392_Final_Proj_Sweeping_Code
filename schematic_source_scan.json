@@ -1,0 +1,5 @@
+{
+  "simdir": "{'__error__': '(\"eval\" 0 t nil (\"*Error* eval: undefined function\" asiGetWorkingDir))\\n'}",
+  "rundir": "/nfs/ug/homes-0/g/guanhao7/simulation/harry_guan_ece1392_2026/tb_SBD_top/maestro/results/maestro/ExplorerRun.0/1/harry_guan_ece1392_2026_tb_SBD_top_1",
+  "netfile": "{'__error__': '(\"eval\" 0 t nil (\"*Error* eval: undefined function\" asiGetNetlistFile))\\n'}"
+}

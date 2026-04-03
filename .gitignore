@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Result JSON files (large simulation outputs)
+*_result.json
+
+# OS files
+.DS_Store
+Thumbs.db

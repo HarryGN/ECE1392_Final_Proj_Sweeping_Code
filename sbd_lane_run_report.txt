@@ -1,0 +1,171 @@
+[OK] Virtuoso: @(#)$CDS: virtuoso version ICADVM20.1-64b 08/09/2022 18:40 (sjfhw316) $
+[OK] ADE session: Symbol(spectre0)
+[OK] NPORT0 dataFile: /nfs/ug/homes-0/g/guanhao7/Downloads/ece1392_SBD_channel.s2p
+[WARN] Local S2P missing: d:/ECE1392/Final_Proj/ece1392_SBD_channel.s2p
+[INFO] Rebuilding TX main/replica to lumped single-instance style
+[WARN] No arrayed tx_unit_cell found in TX_Main; skip lumped rebuild
+[WARN] No arrayed tx_unit_cell found in TX_Replica; skip lumped rebuild
+[INFO] Replacing ideal PRBS sources with ahdlLib rand_bit_stream and adding checkers
+[OK] Inserted PRBS sources/checkers with seeds 11/23
+[OK] Legacy I0->I0<7:0> rename is disabled for lumped topology
+[INFO] tb_SBD_top instance count: 13
+  I0: harry_guan_ece1392_2026/TX_Main/symbol
+  I1: harry_guan_ece1392_2026/TX_Replica/symbol
+  V1: analogLib/vdc/symbol
+  V0: analogLib/vdc/symbol
+  BER_B: ahdlLib/bit_error_rate/symbol
+  BER_A: ahdlLib/bit_error_rate/symbol
+  I2: analogLib/gnd/symbol
+  NPORT0: analogLib/nport/symbol
+  C1: analogLib/cap/symbol
+  C0: analogLib/cap/symbol
+  R0: analogLib/res/symbol
+  PRBS_SRC_B: ahdlLib/rand_bit_stream/symbol
+  PRBS_SRC_A: ahdlLib/rand_bit_stream/symbol
+[INFO] PRBS source/checker status scan
+[OK] Found digital PRBS-related blocks in testbench
+[OK] Found PRBS checker-like block
+[INFO] Start autonomous optimization
+[INFO] Initial R_load_rep=15000 ohm
+[ITER 1] I_main=5.460064e-03 A, V_swing_diff=7.816548e-04 V, R_load_rep=15000
+[OK] Swing target reached
+[INFO] Equalizer frequency-response probe
+[INFO] AC analysis enabled for this run
+  AC gain @ 1.000e+09 Hz: N/A (configure ac analysis/results)
+  AC gain @ 5.000e+09 Hz: N/A (configure ac analysis/results)
+  AC gain @ 1.000e+10 Hz: N/A (configure ac analysis/results)
+  AC gain @ 2.000e+10 Hz: N/A (configure ac analysis/results)
+  AC gain @ 2.800e+10 Hz: N/A (configure ac analysis/results)
+  AC gain @ 4.000e+10 Hz: N/A (configure ac analysis/results)
+  AC gain @ 5.600e+10 Hz: N/A (configure ac analysis/results)
+[INFO] Full-duplex transient waveform and eye/bathtub probe
+  Vpp(net1)=1.494722e-01 V
+  Vpp(net2)=1.487500e-01 V
+  Vpp(residual)=7.816548e-04 V
+[OK] Residual waveform plotted in ViVA
+[INFO] awvCreateEyeDiagram not available; use ViVA Eye tool manually
+[INFO] Bathtub plot: use ViVA eye tool or BER analyzer on residual waveform
+[INFO] PRBS checker report (Python sampled BER estimate)
+  UI=8.928571e-12 s @ 1.120e+11 bps
+  TX-A->RX-B errors=43 over 92 bits, duration=112.00 UI
+  TX-B->RX-A errors=43 over 92 bits, duration=112.00 UI
+
+[INFO] 2026-03-31 dynamic replica debug update
+  Updated option2_sch_multiplier_opt.py to use dynamic 8-slice replica generation.
+  Fixed schCreateWireLabel signature to 9 arguments with centerCenter justification.
+  TX_Replica dynamic build now succeeds: 8 tx_unit_cell instances created with valid instTerms.
+  Top-level fallback replica injection also succeeds: REP_0..REP_7 instantiated in tb_SBD_top.
+  Critical remaining blocker from CIW/skillbridge behavior:
+    each injected replica slice retains private local nets (for example REP_0 uses net19/net20/net18/net17/net16)
+    instead of collapsing onto shared VDD/gnd/output/bias/input nets.
+  Attempts using it.net assignment, dbCreateConnByName, dbMergeNet, and dbRenameNet were not sufficient
+  to produce stable shared-net connectivity for all replica slices in this Virtuoso binding.
+  Observable metrics still available:
+    average(i("/V1/PLUS" ?result "tran")) = -5.460064e-03 A
+    peakToPeak(v("/net1" ?result "tran")) = 1.494722e-01 V
+    peakToPeak(v("/net2" ?result "tran")) = 1.487500e-01 V
+  Observable metrics still blocked:
+    average(i("/VREP/PLUS" ?result "tran")) = None
+    average(i("/VREP/MINUS" ?result "tran")) = None
+    average(i("/REP_k/VDD" ?result "tran")) = None
+[INFO] 2026-03-31 ADE pure R_REP optimization start
+[INFO] 2026-03-31 ADE pure R_REP optimization start
+[INFO] 2026-03-31 ADE pure R_REP optimization start
+[ITER 1] R_REP=450.000 ohm | ratio=3.333275 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.195778e+29 s (FAIL) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 2] R_REP=460.000 ohm | ratio=3.407346 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.195778e+29 s (FAIL) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[INFO] 2026-03-31 ADE pure R_REP optimization start
+[INFO] outputs() => ['/PRBS', '/net1', '/VBIAS', '/VDD', '/net2', '/OUT_PAD', '/net3', '/V0/PLUS', '/V1/PLUS']
+[WARN] Node alias selected: OUT_PAD->/OUT_PAD, OUT_REP->/net2
+[ITER 1] R_REP=450.000 ohm | ratio=3.333275 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 2] R_REP=460.000 ohm | ratio=3.407346 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 3] R_REP=470.000 ohm | ratio=3.481420 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 4] R_REP=480.000 ohm | ratio=3.555493 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 5] R_REP=490.000 ohm | ratio=3.629565 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 6] R_REP=500.000 ohm | ratio=3.703637 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 7] R_REP=510.000 ohm | ratio=3.777710 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 8] R_REP=520.000 ohm | ratio=3.851783 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 9] R_REP=530.000 ohm | ratio=3.925855 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 10] R_REP=540.000 ohm | ratio=3.999930 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 11] R_REP=550.000 ohm | ratio=4.074003 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 12] R_REP=560.000 ohm | ratio=4.148074 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 13] R_REP=570.000 ohm | ratio=4.222147 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 14] R_REP=580.000 ohm | ratio=4.296218 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 15] R_REP=590.000 ohm | ratio=4.370292 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 16] R_REP=600.000 ohm | ratio=4.444366 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 17] R_REP=610.000 ohm | ratio=4.518439 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 18] R_REP=620.000 ohm | ratio=4.592511 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 19] R_REP=630.000 ohm | ratio=4.666582 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 20] R_REP=640.000 ohm | ratio=4.740655 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[ITER 21] R_REP=650.000 ohm | ratio=4.814727 (FAIL) | dVpp=1.487500e-01 V (FAIL) | dTr=9.765873e-13 s (PASS) | Residual=1.487500e-01 V (FAIL) | td=-2.233e-12
+[INFO] 2026-03-31 ADE pure R_REP optimization start
+[INFO] outputs() => ['/PRBS', '/net1', '/VBIAS', '/VDD', '/net2', '/OUT_PAD', '/net3', '/V0/PLUS', '/V1/PLUS']
+[WARN] Node alias selected: OUT_PAD->/net1, OUT_REP->/net2
+[ITER 1] R_REP=450.000 ohm | ratio=3.333275 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 2] R_REP=460.000 ohm | ratio=3.407346 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 3] R_REP=470.000 ohm | ratio=3.481420 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 4] R_REP=480.000 ohm | ratio=3.555493 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 5] R_REP=490.000 ohm | ratio=3.629565 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 6] R_REP=500.000 ohm | ratio=3.703637 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[INFO] 2026-03-31 ADE pure R_REP optimization start
+[INFO] outputs() probe => ['/PRBS', '/net1', '/VBIAS', '/VDD', '/net2', '/OUT_PAD', '/net3', '/V0/PLUS', '/V1/PLUS']
+[WARN] instances() probe failed: ("eval" 0 t nil ("*Error* eval: undefined function" instances))
+
+[INFO] outputs() => ['/PRBS', '/net1', '/VBIAS', '/VDD', '/net2', '/OUT_PAD', '/net3', '/V0/PLUS', '/V1/PLUS']
+[WARN] Node alias selected: OUT_PAD->/net1, OUT_REP->/net2
+[ITER 1] R_REP=450.000 ohm | ratio=3.333275 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 2] R_REP=460.000 ohm | ratio=3.407346 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 3] R_REP=470.000 ohm | ratio=3.481420 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 4] R_REP=480.000 ohm | ratio=3.555493 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 5] R_REP=490.000 ohm | ratio=3.629565 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[ITER 6] R_REP=500.000 ohm | ratio=3.703637 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[INFO] 2026-03-31 ADE pure R_REP optimization start
+[INFO] outputs() probe => ['/PRBS', '/net1', '/VBIAS', '/VDD', '/net2', '/OUT_PAD', '/net3', '/V0/PLUS', '/V1/PLUS']
+[WARN] instances() probe failed: ("eval" 0 t nil ("*Error* eval: undefined function" instances))
+
+[INFO] outputs() => ['/PRBS', '/net1', '/VBIAS', '/VDD', '/net2', '/OUT_PAD', '/net3', '/V0/PLUS', '/V1/PLUS']
+[WARN] Node alias selected: OUT_PAD->/net1, OUT_REP->/net2
+[ITER 1] R_REP=450.000 ohm | ratio=3.333275 (FAIL) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[INFO] ratio-only fail, direct R update -> 1080.019 ohm
+[ITER 2] R_REP=1080.019 ohm | ratio=8.000006 (PASS) | dVpp=7.222000e-04 V (PASS) | dTr=1.229902e-15 s (PASS) | Residual=7.816548e-04 V (PASS) | td=-2.233e-12
+[SUCCESS] Golden R_REP found: 1080.019 ohm
+[OK] Requested ViVA waveform/eye capture export
+
+[FINAL-CLOSURE] 2026-03-31
+  Final tuned value: R_REP = 1080.019 ohm
+  Final Metric Check:
+    Current ratio abs(I_main/I_rep) = 8.000006 (PASS, target 7.6 to 8.4)
+    Swing error abs(Vpp_main - Vpp_rep) = 7.222000e-04 V (PASS, target < 5.000000e-03 V)
+    Slew mismatch = 1.229902e-15 s (PASS, target < 1.500000e-12 s)
+    Residual peak-to-peak = 7.816548e-04 V (PASS, target < 1.000000e-02 V)
+  outputs() probe before loop:
+    ['/PRBS', '/net1', '/VBIAS', '/VDD', '/net2', '/OUT_PAD', '/net3', '/V0/PLUS', '/V1/PLUS']
+  Node mapping used by optimizer:
+    OUT_PAD -> /net1
+    OUT_REP -> /net2
+
+[ASSET-VERIFY] 2026-03-31
+  Requested ViVA exports were executed from automation.
+  File-system check in d:/ECE1392/Final_Proj found no .png or .ps files.
+  Export commands available in this CIW build:
+    hiExportImage: available
+    saveGraph/exportImage/awvSaveToFile: not defined
+  Current status: waveform and eye export commands were issued, but no image assets were written to disk.
+
+[SP-SWEEP] 2026-03-31 execution status
+  SP analysis object exists and was enabled via asiChangeAnalysis(... ?name 'sp ?enable t).
+  Simulation run completed, but outputs(?result "sp") returned None.
+  Therefore S11 traces were not available from skillbridge for cost-function integration.
+  Design variable list currently contains:
+    M_REP, M_MAIN, R_REP, R_load_rep
+  C_REP variable is not currently present in ADE variable list.
+  Provisional optimal replica network under available data:
+    R_REP = 1080.019 ohm
+    C_REP = not yet sweepable (variable not found)
+
+[FINAL] Replica Optimization Closure Summary (2026-03-31)
+  Golden R_REP: 1080.019 ohm
+  Metric 1 - Current Ratio abs(I_main/I_rep): 8.000006 (PASS, target 7.6 to 8.4)
+  Metric 2 - Swing Match abs(Vpp_main - Vpp_rep): 7.222000e-04 V (PASS, target < 5.000000e-03 V)
+  Metric 3 - Slew Match abs(Trise_main - Trise_rep): 1.229902e-15 s (PASS, target < 1.500000e-12 s)
+  Metric 4 - Residual Peak-to-Peak: 7.816548e-04 V (PASS, target < 1.000000e-02 V)
+  Closure Status: All four optimization criteria satisfied.

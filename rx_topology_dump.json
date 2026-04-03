@@ -1,0 +1,1783 @@
+{
+  "design_variables": {
+    "td_rep": "0",
+    "R_Rep_Load": "300",
+    "AVDDL": "0.55",
+    "nfin_ileq": "6",
+    "nfin_latch_n": "8",
+    "nfin_latch_p": "12",
+    "nfin_main": "8",
+    "td_clk": "17.85p",
+    "Vin_cap": "100f",
+    "Vrep_cap": "100f",
+    "Vin_res": "2.5k",
+    "Vrep_res": "2.5k",
+    "V_CTRL0": "0.8",
+    "V_CTRL1": "0.8",
+    "CKB": "0",
+    "tau": "0",
+    "V_os": "5.000000e-02",
+    "vos_var": "0.8",
+    "nfin_MAIN_BTM": "2",
+    "nfin_REP": "4",
+    "nfin_REP_BTM": "20",
+    "nfin_MAIN": "20",
+    "nfin_cross": "10"
+  },
+  "target_nets": {
+    "Vb": {
+      "net": "Vb",
+      "connections": [
+        {
+          "instance": "M27",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "Vb"
+            },
+            {
+              "pin": "G",
+              "net": "Vin_ILEQ1"
+            },
+            {
+              "pin": "B",
+              "net": "Va"
+            },
+            {
+              "pin": "S",
+              "net": "Va"
+            }
+          ]
+        },
+        {
+          "instance": "M32",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "Vb"
+            },
+            {
+              "pin": "G",
+              "net": "Vin_ILEQ0"
+            },
+            {
+              "pin": "B",
+              "net": "Va"
+            },
+            {
+              "pin": "S",
+              "net": "Va"
+            }
+          ]
+        },
+        {
+          "instance": "M8",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "G"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "D_Out"
+            },
+            {
+              "pin": "G",
+              "net": "Vb"
+            },
+            {
+              "pin": "B",
+              "net": "net13"
+            },
+            {
+              "pin": "S",
+              "net": "net13"
+            }
+          ]
+        },
+        {
+          "instance": "M4",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "Vb"
+            },
+            {
+              "pin": "G",
+              "net": "TX_0_OUT_PAD"
+            },
+            {
+              "pin": "B",
+              "net": "Va"
+            },
+            {
+              "pin": "S",
+              "net": "Va"
+            }
+          ]
+        },
+        {
+          "instance": "M31",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "S",
+            "B"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "CKB"
+            },
+            {
+              "pin": "D",
+              "net": "Vd"
+            },
+            {
+              "pin": "S",
+              "net": "Vb"
+            },
+            {
+              "pin": "B",
+              "net": "Vb"
+            }
+          ]
+        },
+        {
+          "instance": "M6",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "CKB"
+            },
+            {
+              "pin": "D",
+              "net": "Vb"
+            },
+            {
+              "pin": "S",
+              "net": "gnd!"
+            },
+            {
+              "pin": "B",
+              "net": "gnd!"
+            }
+          ]
+        }
+      ]
+    },
+    "Vd": {
+      "net": "Vd",
+      "connections": [
+        {
+          "instance": "M33",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "Vd"
+            },
+            {
+              "pin": "G",
+              "net": "Vrep_ILEQ0"
+            },
+            {
+              "pin": "B",
+              "net": "Vc"
+            },
+            {
+              "pin": "S",
+              "net": "Vc"
+            }
+          ]
+        },
+        {
+          "instance": "M30",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "Vd"
+            },
+            {
+              "pin": "G",
+              "net": "Vrep_ILEQ1"
+            },
+            {
+              "pin": "B",
+              "net": "Vc"
+            },
+            {
+              "pin": "S",
+              "net": "Vc"
+            }
+          ]
+        },
+        {
+          "instance": "M15",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "G"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "G",
+              "net": "Vd"
+            },
+            {
+              "pin": "B",
+              "net": "net44"
+            },
+            {
+              "pin": "S",
+              "net": "net44"
+            }
+          ]
+        },
+        {
+          "instance": "M11",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "Vd"
+            },
+            {
+              "pin": "G",
+              "net": "TX_0_OUT_REP"
+            },
+            {
+              "pin": "B",
+              "net": "Vc"
+            },
+            {
+              "pin": "S",
+              "net": "Vc"
+            }
+          ]
+        },
+        {
+          "instance": "M31",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "CKB"
+            },
+            {
+              "pin": "D",
+              "net": "Vd"
+            },
+            {
+              "pin": "S",
+              "net": "Vb"
+            },
+            {
+              "pin": "B",
+              "net": "Vb"
+            }
+          ]
+        },
+        {
+          "instance": "M22",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "CKB"
+            },
+            {
+              "pin": "D",
+              "net": "Vd"
+            },
+            {
+              "pin": "S",
+              "net": "gnd!"
+            },
+            {
+              "pin": "B",
+              "net": "gnd!"
+            }
+          ]
+        }
+      ]
+    },
+    "D_Out": {
+      "net": "D_Out",
+      "connections": [
+        {
+          "instance": "M26",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "D_Out"
+            },
+            {
+              "pin": "G",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "B",
+              "net": "VDD"
+            },
+            {
+              "pin": "S",
+              "net": "VDD"
+            }
+          ]
+        },
+        {
+          "instance": "M25",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "G"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "G",
+              "net": "D_Out"
+            },
+            {
+              "pin": "B",
+              "net": "VDD"
+            },
+            {
+              "pin": "S",
+              "net": "VDD"
+            }
+          ]
+        },
+        {
+          "instance": "M8",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "D_Out"
+            },
+            {
+              "pin": "G",
+              "net": "Vb"
+            },
+            {
+              "pin": "B",
+              "net": "net13"
+            },
+            {
+              "pin": "S",
+              "net": "net13"
+            }
+          ]
+        },
+        {
+          "instance": "M24",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "D",
+              "net": "D_Out"
+            },
+            {
+              "pin": "S",
+              "net": "gnd!"
+            },
+            {
+              "pin": "B",
+              "net": "gnd!"
+            }
+          ]
+        },
+        {
+          "instance": "M23",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "G"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "D_Out"
+            },
+            {
+              "pin": "D",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "S",
+              "net": "gnd!"
+            },
+            {
+              "pin": "B",
+              "net": "gnd!"
+            }
+          ]
+        },
+        {
+          "instance": "M10",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "CKB"
+            },
+            {
+              "pin": "D",
+              "net": "D_Out"
+            },
+            {
+              "pin": "S",
+              "net": "gnd!"
+            },
+            {
+              "pin": "B",
+              "net": "gnd!"
+            }
+          ]
+        }
+      ]
+    },
+    "DB_Out": {
+      "net": "DB_Out",
+      "connections": [
+        {
+          "instance": "M26",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "G"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "D_Out"
+            },
+            {
+              "pin": "G",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "B",
+              "net": "VDD"
+            },
+            {
+              "pin": "S",
+              "net": "VDD"
+            }
+          ]
+        },
+        {
+          "instance": "M25",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "G",
+              "net": "D_Out"
+            },
+            {
+              "pin": "B",
+              "net": "VDD"
+            },
+            {
+              "pin": "S",
+              "net": "VDD"
+            }
+          ]
+        },
+        {
+          "instance": "M15",
+          "lib": "tsmcN16",
+          "cell": "pch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "D",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "G",
+              "net": "Vd"
+            },
+            {
+              "pin": "B",
+              "net": "net44"
+            },
+            {
+              "pin": "S",
+              "net": "net44"
+            }
+          ]
+        },
+        {
+          "instance": "M24",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "G"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "D",
+              "net": "D_Out"
+            },
+            {
+              "pin": "S",
+              "net": "gnd!"
+            },
+            {
+              "pin": "B",
+              "net": "gnd!"
+            }
+          ]
+        },
+        {
+          "instance": "M23",
+          "lib": "tsmcN16",
+          "cell": "nch_lvt_mac",
+          "pins_on_target_net": [
+            "D"
+          ],
+          "all_pins": [
+            {
+              "pin": "G",
+              "net": "D_Out"
+            },
+            {
+              "pin": "D",
+              "net": "DB_Out"
+            },
+            {
+              "pin": "S",
+              "net": "gnd!"
+            },
+            {
+              "pin": "B",
+              "net": "gnd!"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "all_instances": [
+    {
+      "instance": "G",
+      "lib": null,
+      "cell": null,
+      "pins": [
+        {
+          "pin": "Va",
+          "net": "gnd!"
+        },
+        {
+          "pin": "[<remote instTerm@0x3b0b952b>, <remote <remote net@0x3b0b87bf>@0x3b0b952a>, <remote instTerm@0x3b0b9529>, <remote <remote net@0x3b0b879e>@0x3b0b9528>]",
+          "net": "PRBS1"
+        }
+      ]
+    },
+    {
+      "instance": "net44",
+      "lib": "analogLib",
+      "cell": "vsource",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        },
+        {
+          "pin": "PLUS",
+          "net": "PRBS_REP"
+        }
+      ]
+    },
+    {
+      "instance": "V5",
+      "lib": null,
+      "cell": "vsource",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "DB_Out"
+        },
+        {
+          "pin": "PLUS",
+          "net": "PRBS1"
+        }
+      ]
+    },
+    {
+      "instance": "V3",
+      "lib": "analogLib",
+      "cell": "Vc",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        },
+        {
+          "pin": "PLUS",
+          "net": "PRBS"
+        }
+      ]
+    },
+    {
+      "instance": "M27",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vb"
+        },
+        {
+          "pin": "G",
+          "net": "Vin_ILEQ1"
+        },
+        {
+          "pin": "B",
+          "net": "Va"
+        },
+        {
+          "pin": "S",
+          "net": "Va"
+        }
+      ]
+    },
+    {
+      "instance": "M33",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vd"
+        },
+        {
+          "pin": "G",
+          "net": "Vrep_ILEQ0"
+        },
+        {
+          "pin": "B",
+          "net": "Vc"
+        },
+        {
+          "pin": "S",
+          "net": "Vc"
+        }
+      ]
+    },
+    {
+      "instance": "M32",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vb"
+        },
+        {
+          "pin": "G",
+          "net": "Vin_ILEQ0"
+        },
+        {
+          "pin": "B",
+          "net": "Va"
+        },
+        {
+          "pin": "S",
+          "net": "Va"
+        }
+      ]
+    },
+    {
+      "instance": "M26",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "D_Out"
+        },
+        {
+          "pin": "G",
+          "net": "DB_Out"
+        },
+        {
+          "pin": "B",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "VDD"
+        }
+      ]
+    },
+    {
+      "instance": "M25",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vc"
+        },
+        {
+          "pin": "G",
+          "net": "D_Out"
+        },
+        {
+          "pin": "B",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "VDC_REP"
+        }
+      ]
+    },
+    {
+      "instance": "M19",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "net44"
+        },
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "B",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "VDD"
+        }
+      ]
+    },
+    {
+      "instance": "M30",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vd"
+        },
+        {
+          "pin": "G",
+          "net": "Vrep_ILEQ1"
+        },
+        {
+          "pin": "B",
+          "net": "Vc"
+        },
+        {
+          "pin": "S",
+          "net": "Vc"
+        }
+      ]
+    },
+    {
+      "instance": "M15",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "DB_Out"
+        },
+        {
+          "pin": "G",
+          "net": "Vd"
+        },
+        {
+          "pin": "B",
+          "net": "net44"
+        },
+        {
+          "pin": "S",
+          "net": "net44"
+        }
+      ]
+    },
+    {
+      "instance": "M20",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vc"
+        },
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "B",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "VDD"
+        }
+      ]
+    },
+    {
+      "instance": "M8",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "D_Out"
+        },
+        {
+          "pin": "G",
+          "net": "Vb"
+        },
+        {
+          "pin": "B",
+          "net": "net13"
+        },
+        {
+          "pin": "S",
+          "net": "net13"
+        }
+      ]
+    },
+    {
+      "instance": "M7",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "net13"
+        },
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "B",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "VDD"
+        }
+      ]
+    },
+    {
+      "instance": "M5",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Va"
+        },
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "B",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "VDD"
+        }
+      ]
+    },
+    {
+      "instance": "M4",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vb"
+        },
+        {
+          "pin": "G",
+          "net": "TX_0_OUT_PAD"
+        },
+        {
+          "pin": "B",
+          "net": "<remote net@0x3b0b87a6>"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M11",
+      "lib": "tsmcN16",
+      "cell": "pch_lvt_mac",
+      "pins": [
+        {
+          "pin": "D",
+          "net": "Vd"
+        },
+        {
+          "pin": "G",
+          "net": "Vb"
+        },
+        {
+          "pin": "B",
+          "net": "Vc"
+        },
+        {
+          "pin": "S",
+          "net": "Vc"
+        }
+      ]
+    },
+    {
+      "instance": "V22",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "VBIAS_REP"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "<remote net@0x3b0b87a6>",
+      "lib": "analogLib",
+      "cell": "TX_1_OUT_PAD",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "VDC_REP"
+        },
+        {
+          "pin": "<remote net@0x3b0b87bf>",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V18",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "CKB1"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V23",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "BIAS_ILEQ"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V19",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "CILEQ_1"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V2",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "VDD"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V4",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "VDD_REP"
+        },
+        {
+          "pin": "MINUS",
+          "net": null
+        }
+      ]
+    },
+    {
+      "instance": "V20",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "<remote net@0x3b0b87d5>"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V0",
+      "lib": "analogLib",
+      "cell": "vdc",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "VBIAS"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V7",
+      "lib": null,
+      "cell": null,
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "VDC"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V14",
+      "lib": "analogLib",
+      "cell": "vpulse",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "CK"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "V15",
+      "lib": "analogLib",
+      "cell": "vpulse",
+      "pins": [
+        {
+          "pin": "PLUS",
+          "net": "CKB"
+        },
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "I2",
+      "lib": "analogLib",
+      "cell": "gnd",
+      "pins": [
+        {
+          "pin": "gnd!",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "NPORT0",
+      "lib": "analogLib",
+      "cell": "nport",
+      "pins": [
+        {
+          "pin": "common",
+          "net": "gnd!"
+        },
+        {
+          "pin": "p2",
+          "net": "TX_1_OUT_PAD"
+        },
+        {
+          "pin": "p1",
+          "net": "TX_0_OUT_PAD"
+        }
+      ]
+    },
+    {
+      "instance": "R5",
+      "lib": "analogLib",
+      "cell": "res",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "Vrep_ILEQ0"
+        },
+        {
+          "pin": "PLUS",
+          "net": "BIAS_ILEQ"
+        }
+      ]
+    },
+    {
+      "instance": "R18",
+      "lib": "analogLib",
+      "cell": "res",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        },
+        {
+          "pin": "PLUS",
+          "net": "TX_1_OUT_PAD"
+        }
+      ]
+    },
+    {
+      "instance": "R4",
+      "lib": "analogLib",
+      "cell": "res",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "Vin_ILEQ0"
+        },
+        {
+          "pin": "PLUS",
+          "net": "BIAS_ILEQ"
+        }
+      ]
+    },
+    {
+      "instance": "R2",
+      "lib": "analogLib",
+      "cell": "res",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "Vrep_ILEQ1"
+        },
+        {
+          "pin": "PLUS",
+          "net": "BIAS_ILEQ"
+        }
+      ]
+    },
+    {
+      "instance": "R3",
+      "lib": "analogLib",
+      "cell": "res",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "Vin_ILEQ1"
+        },
+        {
+          "pin": "PLUS",
+          "net": "BIAS_ILEQ"
+        }
+      ]
+    },
+    {
+      "instance": "R19",
+      "lib": "analogLib",
+      "cell": "res",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "gnd!"
+        },
+        {
+          "pin": "PLUS",
+          "net": "net1"
+        }
+      ]
+    },
+    {
+      "instance": "C0",
+      "lib": "analogLib",
+      "cell": "cap",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "Vin_ILEQ0"
+        },
+        {
+          "pin": "PLUS",
+          "net": "TX_0_OUT_PAD"
+        }
+      ]
+    },
+    {
+      "instance": "C2",
+      "lib": "analogLib",
+      "cell": "cap",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "TX_0_OUT_REP"
+        },
+        {
+          "pin": "PLUS",
+          "net": "Vrep_ILEQ1"
+        }
+      ]
+    },
+    {
+      "instance": "C1",
+      "lib": "analogLib",
+      "cell": "cap",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "Vin_ILEQ1"
+        },
+        {
+          "pin": "PLUS",
+          "net": "TX_0_OUT_PAD"
+        }
+      ]
+    },
+    {
+      "instance": "C3",
+      "lib": "analogLib",
+      "cell": "cap",
+      "pins": [
+        {
+          "pin": "MINUS",
+          "net": "TX_0_OUT_REP"
+        },
+        {
+          "pin": "PLUS",
+          "net": "Vrep_ILEQ0"
+        }
+      ]
+    },
+    {
+      "instance": "M28",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "CILEQ_1"
+        },
+        {
+          "pin": "D",
+          "net": "Vin_ILEQ1"
+        },
+        {
+          "pin": "S",
+          "net": "Vrep_ILEQ1"
+        },
+        {
+          "pin": "B",
+          "net": "Vrep_ILEQ1"
+        }
+      ]
+    },
+    {
+      "instance": "M29",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "CILEQ_0"
+        },
+        {
+          "pin": "D",
+          "net": "Vin_ILEQ0"
+        },
+        {
+          "pin": "S",
+          "net": "Vrep_ILEQ0"
+        },
+        {
+          "pin": "B",
+          "net": "Vrep_ILEQ0"
+        }
+      ]
+    },
+    {
+      "instance": "M35",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS1"
+        },
+        {
+          "pin": "D",
+          "net": "TX_1_OUT_PAD"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M34",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS1"
+        },
+        {
+          "pin": "D",
+          "net": "TX_1_OUT_REP"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M31",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "D",
+          "net": "Vd"
+        },
+        {
+          "pin": "S",
+          "net": "Vb"
+        },
+        {
+          "pin": "B",
+          "net": "Vb"
+        }
+      ]
+    },
+    {
+      "instance": "M37",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS1"
+        },
+        {
+          "pin": "D",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "TX_1_OUT_PAD"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M24",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "DB_Out"
+        },
+        {
+          "pin": "D",
+          "net": "D_Out"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M23",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "D_Out"
+        },
+        {
+          "pin": "D",
+          "net": "DB_Out"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M21",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "D",
+          "net": "DB_Out"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M10",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "D",
+          "net": "D_Out"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M36",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS1"
+        },
+        {
+          "pin": "D",
+          "net": "VDD_REP"
+        },
+        {
+          "pin": "S",
+          "net": "TX_1_OUT_REP"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M6",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "D",
+          "net": "Vb"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M22",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "CKB"
+        },
+        {
+          "pin": "D",
+          "net": "Vd"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M0",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS"
+        },
+        {
+          "pin": "D",
+          "net": "VDD"
+        },
+        {
+          "pin": "S",
+          "net": "TX_0_OUT_PAD"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M1",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS"
+        },
+        {
+          "pin": "D",
+          "net": "TX_0_OUT_PAD"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M3",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS_REP"
+        },
+        {
+          "pin": "D",
+          "net": "VDD_REP"
+        },
+        {
+          "pin": "S",
+          "net": "TX_0_OUT_REP"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    },
+    {
+      "instance": "M2",
+      "lib": "tsmcN16",
+      "cell": "nch_lvt_mac",
+      "pins": [
+        {
+          "pin": "G",
+          "net": "PRBS_REP"
+        },
+        {
+          "pin": "D",
+          "net": "TX_0_OUT_REP"
+        },
+        {
+          "pin": "S",
+          "net": "gnd!"
+        },
+        {
+          "pin": "B",
+          "net": "gnd!"
+        }
+      ]
+    }
+  ]
+}

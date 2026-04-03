@@ -1,0 +1,17 @@
+{
+  "csv": "d:\\ECE1392\\Final_Proj\\transient_raw_only.csv",
+  "t_stop_ns": 2.0,
+  "samples": 401,
+  "signals": [
+    "CKB",
+    "PRBS1",
+    "TX_1_OUT_PAD",
+    "TX_0_OUT_PAD",
+    "TX_0_OUT_REP",
+    "Vb",
+    "Vd",
+    "D_Out",
+    "DB_Out",
+    "Vb_minus_Vd"
+  ]
+}

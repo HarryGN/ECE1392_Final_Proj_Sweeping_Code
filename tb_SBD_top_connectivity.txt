@@ -1,0 +1,489 @@
+tb_SBD_top full connectivity
+================================================================================
+
+Source: d:\ECE1392\Final_Proj\tb_SBD_top_remote_netlist.scs
+Instances: 58
+
+Instances
+--------------------------------------------------------------------------------
+V8: vsource
+  nodes : PRBS1 0
+  params: type=prbs val0=800m val1=0 rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[123]
+
+V6: vsource
+  nodes : PRBS_REP 0
+  params: type=prbs val0=0 val1=800m rise=2p fall=2p          delay=td_rep period=17.86p registerlength=13 lfsrseed=[2 4 6 8 10          12 14 16 18 20 22 24 26 28 30 32]
+
+V5: vsource
+  nodes : PRBS1 0
+  params: type=prbs val0=800m val1=0 rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[123]
+
+V3: vsource
+  nodes : PRBS 0
+  params: type=prbs val0=0 val1=800m rise=2p fall=2p          period=17.86p registerlength=13 lfsrseed=[2 4 6 8 10 12 14 16 18          20 22 24 26 28 30 32]
+
+M27: pch_lvt_mac
+  nodes : Vb Vin_ILEQ1 Va Va
+  params: l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n
+
+M33: pch_lvt_mac
+  nodes : Vd Vrep_ILEQ0 Vc Vc
+  params: l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n
+
+M32: pch_lvt_mac
+  nodes : Vb Vin_ILEQ0 Va Va
+  params: l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n
+
+M26: pch_lvt_mac
+  nodes : D_Out DB_Out VDD VDD
+  params: l=16.0n nfin=nfin_latch_p          w=10n+48n*(nfin_latch_p-1) multi=1 nf=1 sa=90n sb=90n
+
+M25: pch_lvt_mac
+  nodes : DB_Out D_Out VDD VDD
+  params: l=16.0n nfin=nfin_latch_p          w=10n+48n*(nfin_latch_p-1) multi=1 nf=1 sa=90n sb=90n
+
+M19: pch_lvt_mac
+  nodes : net44 CKB VDD VDD
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n
+
+M30: pch_lvt_mac
+  nodes : Vd Vrep_ILEQ1 Vc Vc
+  params: l=16.0n nfin=nfin_ileq          w=10n+48n*(nfin_ileq-1) multi=1 nf=1 sa=90n sb=90n
+
+M15: pch_lvt_mac
+  nodes : DB_Out Vd net44 net44
+  params: l=16n nfin=2 w=58n multi=1 nf=1          sa=90n sb=90n
+
+M20: pch_lvt_mac
+  nodes : Vc CKB VDD VDD
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n
+
+M8: pch_lvt_mac
+  nodes : D_Out Vb net13 net13
+  params: l=16n nfin=2 w=58n multi=1 nf=1          sa=90n sb=90n
+
+M7: pch_lvt_mac
+  nodes : net13 CKB VDD VDD
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n
+
+M5: pch_lvt_mac
+  nodes : Va CKB VDD VDD
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n
+
+M4: pch_lvt_mac
+  nodes : Vb TX_0_OUT_PAD Va Va
+  params: l=16.0n nfin=nfin_main          w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n
+
+M11: pch_lvt_mac
+  nodes : Vd TX_0_OUT_REP Vc Vc
+  params: l=16.0n nfin=nfin_main          w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n
+
+V22: vsource
+  nodes : VBIAS_REP 0
+  params: dc=400.0m mag=1 phase=180 type=dc
+
+V21: vsource
+  nodes : VDC_REP 0
+  params: dc=400.0m mag=1 phase=180 type=dc
+
+V18: vsource
+  nodes : CKB1 0
+  params: dc=CKB mag=1 type=dc
+
+V23: vsource
+  nodes : BIAS_ILEQ 0
+  params: dc=300.0m type=dc
+
+V19: vsource
+  nodes : CILEQ_1 0
+  params: dc=V_CTRL1 type=dc
+
+V2: vsource
+  nodes : VDD 0
+  params: dc=800.0m type=dc
+
+V4: vsource
+  nodes : VDD_REP 0
+  params: dc=800.0m type=dc
+
+V20: vsource
+  nodes : CILEQ_0 0
+  params: dc=V_CTRL0 type=dc
+
+V0: vsource
+  nodes : VBIAS 0
+  params: dc=300m phase=0 type=dc
+
+V7: vsource
+  nodes : VDC 0
+  params: dc=400.0m mag=0 phase=0 type=dc
+
+V14: vsource
+  nodes : CK 0
+  params: type=pulse val0=0 val1=800.0m period=35.7p delay=td_clk          rise=2p fall=2p width=17.85p
+
+V15: vsource
+  nodes : CKB 0
+  params: type=pulse val0=0 val1=800.0m period=35.7p rise=2p          fall=2p width=17.85p
+
+NPORT0: nport
+  nodes : TX_0_OUT_PAD 0 TX_1_OUT_PAD 0
+  params: file="/nfs/ug/homes-0/g/guanhao7/Downloads/ece1392_SBD_channel.s2p"          interp=spline
+
+R5: resistor
+  nodes : BIAS_ILEQ Vrep_ILEQ0
+  params: r=Vrep_res
+
+R18: resistor
+  nodes : TX_1_OUT_PAD 0
+  params: r=50
+
+R4: resistor
+  nodes : BIAS_ILEQ Vin_ILEQ0
+  params: r=Vin_res
+
+R2: resistor
+  nodes : BIAS_ILEQ Vrep_ILEQ1
+  params: r=Vrep_res
+
+R3: resistor
+  nodes : BIAS_ILEQ Vin_ILEQ1
+  params: r=Vin_res
+
+R19: resistor
+  nodes : net1 0
+  params: r=R_Rep_Load
+
+C0: capacitor
+  nodes : TX_0_OUT_PAD Vin_ILEQ0
+  params: c=Vin_cap
+
+C2: capacitor
+  nodes : Vrep_ILEQ1 TX_0_OUT_REP
+  params: c=Vrep_cap
+
+C1: capacitor
+  nodes : TX_0_OUT_PAD Vin_ILEQ1
+  params: c=Vin_cap
+
+C3: capacitor
+  nodes : Vrep_ILEQ0 TX_0_OUT_REP
+  params: c=Vrep_cap
+
+M28: nch_lvt_mac
+  nodes : Vin_ILEQ1 CILEQ_1 Vrep_ILEQ1 Vrep_ILEQ1
+  params: l=16.0n          nfin=nfin_main w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n
+
+M29: nch_lvt_mac
+  nodes : Vin_ILEQ0 CILEQ_0 Vrep_ILEQ0 Vrep_ILEQ0
+  params: l=16.0n          nfin=nfin_main w=10n+48n*(nfin_main-1) multi=1 nf=1 sa=90n sb=90n
+
+M35: nch_lvt_mac
+  nodes : TX_1_OUT_PAD PRBS1 0 0
+  params: l=16.0n nfin=nfin_MAIN_BTM          w=10n+48n*(nfin_MAIN_BTM-1) multi=1 nf=1 sa=90n sb=90n
+
+M34: nch_lvt_mac
+  nodes : TX_1_OUT_REP PRBS1 0 0
+  params: l=16.0n nfin=nfin_REP_BTM          w=10n+48n*(nfin_REP_BTM-1) multi=1 nf=1 sa=90n sb=90n
+
+M31: nch_lvt_mac
+  nodes : Vd CKB Vb Vb
+  params: l=16.0n nfin=nfin_cross          w=10n+48n*(nfin_cross-1) multi=1 nf=1 sa=90n sb=90n
+
+M37: nch_lvt_mac
+  nodes : VDD PRBS1 TX_1_OUT_PAD 0
+  params: l=16.0n nfin=nfin_MAIN          w=10n+48n*(nfin_MAIN-1) multi=1 nf=1 sa=90n sb=90n
+
+M24: nch_lvt_mac
+  nodes : D_Out DB_Out 0 0
+  params: l=16.0n nfin=nfin_latch_n          w=10n+48n*(nfin_latch_n-1) multi=1 nf=1 sa=90n sb=90n
+
+M23: nch_lvt_mac
+  nodes : DB_Out D_Out 0 0
+  params: l=16.0n nfin=nfin_latch_n          w=10n+48n*(nfin_latch_n-1) multi=1 nf=1 sa=90n sb=90n
+
+M21: nch_lvt_mac
+  nodes : DB_Out CKB 0 0
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n
+
+M10: nch_lvt_mac
+  nodes : D_Out CKB 0 0
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1          sa=90n sb=90n
+
+M36: nch_lvt_mac
+  nodes : VDD_REP PRBS1 TX_1_OUT_REP 0
+  params: l=16.0n nfin=nfin_REP          w=10n+48n*(nfin_REP-1) multi=1 nf=1 sa=90n sb=90n
+
+M6: nch_lvt_mac
+  nodes : Vb CKB 0 0
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1 sa=90n          sb=90n
+
+M22: nch_lvt_mac
+  nodes : Vd CKB 0 0
+  params: l=16.0n nfin=4 w=154.00n multi=1 nf=1 sa=90n          sb=90n
+
+M0: nch_lvt_mac
+  nodes : VDD PRBS TX_0_OUT_PAD 0
+  params: l=16.0n nfin=nfin_MAIN          w=10n+48n*(nfin_MAIN-1) multi=1 nf=1 sa=90n sb=90n
+
+M1: nch_lvt_mac
+  nodes : TX_0_OUT_PAD PRBS 0 0
+  params: l=16.0n nfin=nfin_MAIN_BTM          w=10n+48n*(nfin_MAIN_BTM-1) multi=1 nf=1 sa=90n sb=90n
+
+M3: nch_lvt_mac
+  nodes : VDD_REP PRBS_REP TX_0_OUT_REP 0
+  params: l=16.0n nfin=nfin_REP          w=10n+48n*(nfin_REP-1) multi=1 nf=1 sa=90n sb=90n
+
+M2: nch_lvt_mac
+  nodes : TX_0_OUT_REP PRBS_REP 0 0
+  params: l=16.0n nfin=nfin_REP_BTM          w=10n+48n*(nfin_REP_BTM-1) multi=1 nf=1 sa=90n sb=90n
+
+
+Nets
+--------------------------------------------------------------------------------
+0
+  - V8 (vsource) pin[1]
+  - V6 (vsource) pin[1]
+  - V5 (vsource) pin[1]
+  - V3 (vsource) pin[1]
+  - V22 (vsource) pin[1]
+  - V21 (vsource) pin[1]
+  - V18 (vsource) pin[1]
+  - V23 (vsource) pin[1]
+  - V19 (vsource) pin[1]
+  - V2 (vsource) pin[1]
+  - V4 (vsource) pin[1]
+  - V20 (vsource) pin[1]
+  - V0 (vsource) pin[1]
+  - V7 (vsource) pin[1]
+  - V14 (vsource) pin[1]
+  - V15 (vsource) pin[1]
+  - NPORT0 (nport) pin[1]
+  - NPORT0 (nport) pin[3]
+  - R18 (resistor) pin[1]
+  - R19 (resistor) pin[1]
+  - M35 (nch_lvt_mac) pin[2]
+  - M35 (nch_lvt_mac) pin[3]
+  - M34 (nch_lvt_mac) pin[2]
+  - M34 (nch_lvt_mac) pin[3]
+  - M37 (nch_lvt_mac) pin[3]
+  - M24 (nch_lvt_mac) pin[2]
+  - M24 (nch_lvt_mac) pin[3]
+  - M23 (nch_lvt_mac) pin[2]
+  - M23 (nch_lvt_mac) pin[3]
+  - M21 (nch_lvt_mac) pin[2]
+  - M21 (nch_lvt_mac) pin[3]
+  - M10 (nch_lvt_mac) pin[2]
+  - M10 (nch_lvt_mac) pin[3]
+  - M36 (nch_lvt_mac) pin[3]
+  - M6 (nch_lvt_mac) pin[2]
+  - M6 (nch_lvt_mac) pin[3]
+  - M22 (nch_lvt_mac) pin[2]
+  - M22 (nch_lvt_mac) pin[3]
+  - M0 (nch_lvt_mac) pin[3]
+  - M1 (nch_lvt_mac) pin[2]
+  - M1 (nch_lvt_mac) pin[3]
+  - M3 (nch_lvt_mac) pin[3]
+  - M2 (nch_lvt_mac) pin[2]
+  - M2 (nch_lvt_mac) pin[3]
+
+BIAS_ILEQ
+  - V23 (vsource) pin[0]
+  - R5 (resistor) pin[0]
+  - R4 (resistor) pin[0]
+  - R2 (resistor) pin[0]
+  - R3 (resistor) pin[0]
+
+CILEQ_0
+  - V20 (vsource) pin[0]
+  - M29 (nch_lvt_mac) pin[1]
+
+CILEQ_1
+  - V19 (vsource) pin[0]
+  - M28 (nch_lvt_mac) pin[1]
+
+CK
+  - V14 (vsource) pin[0]
+
+CKB
+  - M19 (pch_lvt_mac) pin[1]
+  - M20 (pch_lvt_mac) pin[1]
+  - M7 (pch_lvt_mac) pin[1]
+  - M5 (pch_lvt_mac) pin[1]
+  - V15 (vsource) pin[0]
+  - M31 (nch_lvt_mac) pin[1]
+  - M21 (nch_lvt_mac) pin[1]
+  - M10 (nch_lvt_mac) pin[1]
+  - M6 (nch_lvt_mac) pin[1]
+  - M22 (nch_lvt_mac) pin[1]
+
+CKB1
+  - V18 (vsource) pin[0]
+
+DB_Out
+  - M26 (pch_lvt_mac) pin[1]
+  - M25 (pch_lvt_mac) pin[0]
+  - M15 (pch_lvt_mac) pin[0]
+  - M24 (nch_lvt_mac) pin[1]
+  - M23 (nch_lvt_mac) pin[0]
+  - M21 (nch_lvt_mac) pin[0]
+
+D_Out
+  - M26 (pch_lvt_mac) pin[0]
+  - M25 (pch_lvt_mac) pin[1]
+  - M8 (pch_lvt_mac) pin[0]
+  - M24 (nch_lvt_mac) pin[0]
+  - M23 (nch_lvt_mac) pin[1]
+  - M10 (nch_lvt_mac) pin[0]
+
+PRBS
+  - V3 (vsource) pin[0]
+  - M0 (nch_lvt_mac) pin[1]
+  - M1 (nch_lvt_mac) pin[1]
+
+PRBS1
+  - V8 (vsource) pin[0]
+  - V5 (vsource) pin[0]
+  - M35 (nch_lvt_mac) pin[1]
+  - M34 (nch_lvt_mac) pin[1]
+  - M37 (nch_lvt_mac) pin[1]
+  - M36 (nch_lvt_mac) pin[1]
+
+PRBS_REP
+  - V6 (vsource) pin[0]
+  - M3 (nch_lvt_mac) pin[1]
+  - M2 (nch_lvt_mac) pin[1]
+
+TX_0_OUT_PAD
+  - M4 (pch_lvt_mac) pin[1]
+  - NPORT0 (nport) pin[0]
+  - C0 (capacitor) pin[0]
+  - C1 (capacitor) pin[0]
+  - M0 (nch_lvt_mac) pin[2]
+  - M1 (nch_lvt_mac) pin[0]
+
+TX_0_OUT_REP
+  - M11 (pch_lvt_mac) pin[1]
+  - C2 (capacitor) pin[1]
+  - C3 (capacitor) pin[1]
+  - M3 (nch_lvt_mac) pin[2]
+  - M2 (nch_lvt_mac) pin[0]
+
+TX_1_OUT_PAD
+  - NPORT0 (nport) pin[2]
+  - R18 (resistor) pin[0]
+  - M35 (nch_lvt_mac) pin[0]
+  - M37 (nch_lvt_mac) pin[2]
+
+TX_1_OUT_REP
+  - M34 (nch_lvt_mac) pin[0]
+  - M36 (nch_lvt_mac) pin[2]
+
+VBIAS
+  - V0 (vsource) pin[0]
+
+VBIAS_REP
+  - V22 (vsource) pin[0]
+
+VDC
+  - V7 (vsource) pin[0]
+
+VDC_REP
+  - V21 (vsource) pin[0]
+
+VDD
+  - M26 (pch_lvt_mac) pin[2]
+  - M26 (pch_lvt_mac) pin[3]
+  - M25 (pch_lvt_mac) pin[2]
+  - M25 (pch_lvt_mac) pin[3]
+  - M19 (pch_lvt_mac) pin[2]
+  - M19 (pch_lvt_mac) pin[3]
+  - M20 (pch_lvt_mac) pin[2]
+  - M20 (pch_lvt_mac) pin[3]
+  - M7 (pch_lvt_mac) pin[2]
+  - M7 (pch_lvt_mac) pin[3]
+  - M5 (pch_lvt_mac) pin[2]
+  - M5 (pch_lvt_mac) pin[3]
+  - V2 (vsource) pin[0]
+  - M37 (nch_lvt_mac) pin[0]
+  - M0 (nch_lvt_mac) pin[0]
+
+VDD_REP
+  - V4 (vsource) pin[0]
+  - M36 (nch_lvt_mac) pin[0]
+  - M3 (nch_lvt_mac) pin[0]
+
+Va
+  - M27 (pch_lvt_mac) pin[2]
+  - M27 (pch_lvt_mac) pin[3]
+  - M32 (pch_lvt_mac) pin[2]
+  - M32 (pch_lvt_mac) pin[3]
+  - M5 (pch_lvt_mac) pin[0]
+  - M4 (pch_lvt_mac) pin[2]
+  - M4 (pch_lvt_mac) pin[3]
+
+Vb
+  - M27 (pch_lvt_mac) pin[0]
+  - M32 (pch_lvt_mac) pin[0]
+  - M8 (pch_lvt_mac) pin[1]
+  - M4 (pch_lvt_mac) pin[0]
+  - M31 (nch_lvt_mac) pin[2]
+  - M31 (nch_lvt_mac) pin[3]
+  - M6 (nch_lvt_mac) pin[0]
+
+Vc
+  - M33 (pch_lvt_mac) pin[2]
+  - M33 (pch_lvt_mac) pin[3]
+  - M30 (pch_lvt_mac) pin[2]
+  - M30 (pch_lvt_mac) pin[3]
+  - M20 (pch_lvt_mac) pin[0]
+  - M11 (pch_lvt_mac) pin[2]
+  - M11 (pch_lvt_mac) pin[3]
+
+Vd
+  - M33 (pch_lvt_mac) pin[0]
+  - M30 (pch_lvt_mac) pin[0]
+  - M15 (pch_lvt_mac) pin[1]
+  - M11 (pch_lvt_mac) pin[0]
+  - M31 (nch_lvt_mac) pin[0]
+  - M22 (nch_lvt_mac) pin[0]
+
+Vin_ILEQ0
+  - M32 (pch_lvt_mac) pin[1]
+  - R4 (resistor) pin[1]
+  - C0 (capacitor) pin[1]
+  - M29 (nch_lvt_mac) pin[0]
+
+Vin_ILEQ1
+  - M27 (pch_lvt_mac) pin[1]
+  - R3 (resistor) pin[1]
+  - C1 (capacitor) pin[1]
+  - M28 (nch_lvt_mac) pin[0]
+
+Vrep_ILEQ0
+  - M33 (pch_lvt_mac) pin[1]
+  - R5 (resistor) pin[1]
+  - C3 (capacitor) pin[0]
+  - M29 (nch_lvt_mac) pin[2]
+  - M29 (nch_lvt_mac) pin[3]
+
+Vrep_ILEQ1
+  - M30 (pch_lvt_mac) pin[1]
+  - R2 (resistor) pin[1]
+  - C2 (capacitor) pin[0]
+  - M28 (nch_lvt_mac) pin[2]
+  - M28 (nch_lvt_mac) pin[3]
+
+net1
+  - R19 (resistor) pin[0]
+
+net13
+  - M8 (pch_lvt_mac) pin[2]
+  - M8 (pch_lvt_mac) pin[3]
+  - M7 (pch_lvt_mac) pin[0]
+
+net44
+  - M19 (pch_lvt_mac) pin[0]
+  - M15 (pch_lvt_mac) pin[2]
+  - M15 (pch_lvt_mac) pin[3]
+
